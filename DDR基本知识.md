@@ -1,4 +1,4 @@
-## 常用参数说明：
+## 常用参数说明：（https://medium.com/@mitali.soni04）
 
 tRCD: Delay in moving data from DRAM cells to sense amplifiers as a part of row activation command (referred to as activate command)
 
