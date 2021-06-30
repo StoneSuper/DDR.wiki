@@ -1,8 +1,8 @@
 ## 常用参数说明：（https://medium.com/@mitali.soni04）
 
-*tRCD: Delay in moving data from DRAM cells to sense amplifiers as a part of row activation command (referred to as activate command)
+**tRCD**: Delay in moving data from DRAM cells to sense amplifiers as a part of row activation command (referred to as activate command)
 
-*tRAS: The minimum time from the initial issuance of the row access command, till the DRAM cells are ready for a precharge
+**tRAS**: The minimum time from the initial issuance of the row access command, till the DRAM cells are ready for a precharge
 
 For reads, tRAS ≥ tRCD+ tCAS +Max( tCCD, data burst duration)
 
